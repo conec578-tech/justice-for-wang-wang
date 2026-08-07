@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "siteName": "Justice for Wang Wang",
+    "titleSuffix": "Justice for Wang Wang",
+    "homeDescription": "Situs dokumentasi dan advokasi tentang kematian seekor induk anjing liar bernama Wang Wang di Jieyang, Guangdong, Tiongkok pada 28 Juni 2026 — serta kampanye untuk mendorong undang-undang nasional anti-kekejaman terhadap hewan."
+  },
+  "nav": {
+    "home": "Beranda",
+    "story": "Kisah Wang Wang",
+    "timeline": "Garis Waktu",
+    "evidence": "Bukti",
+    "petition": "Petisi",
+    "help": "Cara Membantu",
+    "contact": "Kontak",
+    "signPetition": "Tanda Tangani Petisi"
+  },
+  "footer": {
+    "tagline": "Mendokumentasikan fakta. Menyerukan undang-undang yang melindungi hewan seperti Wang Wang.",
+    "sourceNote": "Situs ini disusun dari dokumentasi dan foto yang telah beredar secara publik terkait kasus ini. Ini adalah proyek advokasi independen, bukan investigasi lembaga penegak hukum atau jurnalistik.",
+    "rights": "Kampanye ini dikelola secara independen untuk mendukung undang-undang perlindungan hewan di Tiongkok.",
+    "languages": "Bahasa"
+  },
+  "warnings": {
+    "graphicLabel": "Konten grafis",
+    "videoLabel": "Konten grafis",
+    "graphicShort": "Gambar ini mendokumentasikan luka yang dialami selama peristiwa yang dijelaskan di halaman ini. Gambar ini dapat mengganggu perasaan Anda.",
+    "reveal": "Klik untuk melihat",
+    "hide": "Sembunyikan gambar",
+    "viewFull": "Lihat gambar penuh",
+    "videoNote": "Rekaman video dari peristiwa ini memang ada dan telah disimpan sebagai bagian dari catatan dokumentasi. Karena sifatnya yang sangat grafis, setiap rekaman di bawah ini disembunyikan di balik layar peringatan dan tidak akan diputar secara otomatis. Kebijaksanaan pemirsa sangat disarankan.",
+    "videoWarningBody": "Rekaman ini mendokumentasikan sebagian dari peristiwa yang dijelaskan di halaman ini secara grafis. Rekaman tidak akan diputar secara otomatis.",
+    "videoConfirm": "Saya mengerti, putar video"
+  },
+  "common": {
+    "readMore": "Baca selengkapnya",
+    "learnMore": "Pelajari lebih lanjut",
+    "backToTop": "Kembali ke atas",
+    "factsHeading": "Fakta yang diketahui",
+    "allegationHeading": "Yang belum terkonfirmasi",
+    "sourceLabel": "Sumber",
+    "statusUnconfirmed": "Belum ada konfirmasi publik hingga tulisan ini dibuat"
+  },
+  "home": {
+    "heroKicker": "Kasus kekejaman terhadap hewan dari Jieyang, Guangdong, Tiongkok",
+    "heroTitle": "Justice for Wang Wang",
+    "heroSubtitle": "Pada 28 Juni 2026, seekor induk anjing liar dan anak-anaknya yang baru lahir dibunuh di Desa Pingpu, Kota Jieyang, Provinsi Guangdong. Situs ini mendokumentasikan apa yang diketahui, dan mendukung seruan untuk undang-undang nasional anti-kekejaman terhadap hewan di Tiongkok.",
+    "ctaStory": "Baca Kisahnya",
+    "ctaPetition": "Tanda Tangani Petisi",
+    "factDateLabel": "Tanggal",
+    "factDateValue": "28 Juni 2026",
+    "factLocationLabel": "Lokasi",
+    "factLocationValue": "Desa Pingpu, Kecamatan Xinheng, Distrik Jiedong, Kota Jieyang, Guangdong, Tiongkok",
+    "factWhoLabel": "Korban",
+    "factWhoValue": "Seekor induk anjing liar (\"Wang Wang\") dan anak-anaknya yang baru lahir",
+    "factAskLabel": "Tuntutan",
+    "factAskValue": "Undang-undang nasional di Tiongkok yang menjadikan kekejaman terhadap hewan sebagai pelanggaran yang dapat dihukum",
+    "missionHeading": "Mengapa situs ini dibuat",
+    "missionBody": "Tiongkok saat ini belum memiliki undang-undang nasional yang secara khusus mengkriminalkan kekejaman terhadap hewan. Situs ini dibuat untuk mendokumentasikan, seakurat mungkin, sebuah kasus yang telah menimbulkan keresahan publik yang luas di Tiongkok sejak rekamannya mulai beredar daring — serta mengarahkan respons publik itu menjadi dukungan bagi perubahan undang-undang, bukan menjadi upaya mengidentifikasi atau merundung individu tertentu. Karena beberapa orang yang dilaporkan terlibat adalah anak di bawah umur, situs ini tidak mempublikasikan nama, foto, atau detail identitas siapa pun yang dituduh terkait kasus ini.",
+    "summaryHeading": "Ringkasan kejadian",
+    "summaryBody": "Berdasarkan dokumentasi yang disusun oleh para pegiat advokasi dan ditinjau untuk situs ini, seekor induk anjing liar yang tinggal di dekat pipa saluran air di pinggir jalan bersama anak-anaknya yang baru lahir dibunuh dalam rentang waktu yang cukup lama pada 28 Juni 2026. Bukti foto dan video, bersama sebuah surat permohonan yang diajukan kepada organisasi internasional, menggambarkan bahwa anak-anak anjing dibunuh terlebih dahulu, diikuti oleh induknya yang dipukuli dan dibakar. Ringkasan ini mencerminkan apa yang ditunjukkan oleh dokumentasi yang tersisa; sebagian detail mengenai niat dan urutan kejadian didasarkan pada catatan yang disusun tersebut, bukan verifikasi independen.",
+    "summaryLink": "Baca kisah selengkapnya",
+    "warningHeading": "Catatan tentang konten grafis",
+    "warningBody": "Halaman Bukti berisi foto-foto dan rekaman video yang mendokumentasikan luka dan kejadian ini. Masing-masing disembunyikan di balik peringatan konten yang mengharuskan konfirmasi sebelum konten grafis apa pun ditampilkan atau diputar.",
+    "warningLink": "Buka halaman Bukti",
+    "helpHeading": "Yang dapat Anda lakukan",
+    "helpCard1Title": "Tanda tangani petisi",
+    "helpCard1Body": "Cantumkan nama Anda dalam seruan untuk undang-undang nasional anti-kekejaman terhadap hewan di Tiongkok.",
+    "helpCard2Title": "Sebarkan secara bertanggung jawab",
+    "helpCard2Body": "Bagikan situs ini untuk meningkatkan kesadaran — tanpa menyebarkan ulang rekaman grafis.",
+    "helpCard3Title": "Dukung tuntutan legislatif",
+    "helpCard3Body": "Hubungi perwakilan dan organisasi yang dapat bertindak atas hal ini.",
+    "helpLink": "Lihat semua cara membantu"
+  },
+  "story": {
+    "title": "Kisah Wang Wang",
+    "intro": "Catatan ini disusun dari surat permohonan tertulis yang dibuat oleh para pegiat advokasi setelah kasus ini terjadi, bersama foto-foto dan metadata berkas yang ditinjau untuk situs ini. Bagian yang menjelaskan kejadian mencantumkan sumbernya; kami belum memverifikasi setiap detail secara independen.",
+    "section1Heading": "Siapa Wang Wang",
+    "section1Body": "Para pegiat advokasi yang menyusun dokumentasi kasus ini menamai induk anjing tersebut \"Wang Wang.\" Ia adalah anjing liar berukuran kecil, diperkirakan berusia sedikit lebih dari satu tahun, hidup tanpa pemilik atau tempat tinggal tetap di Desa Pingpu, Kota Jieyang, Provinsi Guangdong. Menurut catatan yang disusun, ia pernah melahirkan anak-anak pertamanya saat berusia sekitar enam bulan dan semuanya berhasil diadopsi; pada Juni 2026, ia sedang membesarkan anak-anak keduanya, yang baru berusia sekitar dua minggu saat kejadian dan matanya belum terbuka.",
+    "section2Heading": "Tempat ia tinggal",
+    "section2Body": "Ia dan anak-anaknya tinggal di mulut sebuah pipa saluran air kecil di pinggir jalan — yang ukurannya nyaris hanya cukup untuk tubuhnya dan anak-anaknya — beralaskan kardus dan barang bekas yang ia kumpulkan. Foto-foto di bawah ini, diambil sebelum kejadian, menunjukkan ia sedang beristirahat di dekat situ dan menyusui anak-anaknya.",
+    "section3Heading": "Pagi hari 28 Juni 2026",
+    "section3Body": "Menurut catatan yang disusun, anak-anak anjing dibawa keluar dari pipa saluran air, sehingga memancing sang induk menjauh dari tempat berlindungnya. Yang terjadi setelahnya — terekam dalam foto-foto dan, menurut catatan tersebut, dalam rekaman video — adalah peristiwa yang berlangsung lebih dari satu jam, di mana anak-anak anjing dibunuh dan sang induk mengalami luka parah, termasuk luka bakar, sebelum akhirnya meninggal di lokasi kejadian. Karena detailnya sangat grafis, kami menjelaskan luka-luka yang terdokumentasi di halaman Bukti, di balik peringatan konten, alih-alih menguraikannya secara lengkap di sini.",
+    "section4Heading": "Apa yang ditunjukkan dokumentasi",
+    "section4Body": "Foto-foto yang tersisa konsisten dengan deskripsi dalam catatan tertulis bahwa anak-anak anjing dibunuh sebelum induknya, dan bahwa sang induk mengalami luka bakar sebelum meninggal. Kami belum memverifikasi secara independen klaim dalam catatan tertulis mengenai niat, kondisi psikologis, atau jumlah pasti orang yang terlibat — sebagian sumber menyebutkan empat orang, sebagian lain menyebutkan lima — dan situs ini tidak menyebutkan nama atau menampilkan foto siapa pun terkait kasus ini.",
+    "section5Heading": "Perkembangan setelahnya",
+    "section5Body": "Foto dan video yang dijelaskan dalam catatan yang disusun mulai beredar secara publik di dunia maya pada awal Agustus 2026, memicu reaksi publik yang luas di Tiongkok. Para pegiat advokasi kemudian menyusun surat permohonan tertulis kepada organisasi internasional untuk menarik perhatian terhadap kasus ini, sekaligus terhadap ketiadaan undang-undang nasional anti-kekejaman terhadap hewan di Tiongkok. Hingga tulisan ini dibuat, kami belum menemukan konfirmasi publik atas respons dari penegak hukum atau lembaga legislatif; halaman ini akan diperbarui jika ada perkembangan.",
+    "imageAltNursing": "Wang Wang menyusui anak-anaknya",
+    "imageAltResting": "Wang Wang beristirahat di dekat tempat ia berlindung",
+    "imageAltWaterside": "Wang Wang bersama anak-anaknya di dekat jalan setapak tepi air",
+    "imageAltShelter": "Pipa saluran air di pinggir jalan tempat Wang Wang berlindung bersama anak-anaknya",
+    "evidenceCta": "Lihat bukti yang terdokumentasi"
+  },
+  "timeline": {
+    "title": "Garis Waktu",
+    "intro": "Tanggal-tanggal di bawah ini diambil dari dokumentasi kasus yang disusun, serta metadata berkas foto dan video yang ditinjau untuk situs ini. Tanggal yang bersifat perkiraan telah ditandai sebagai demikian. Status yang belum diketahui secara publik dinyatakan apa adanya, bukan diasumsikan.",
+    "items": [
+      {
+        "date": "Sekitar awal 2026",
+        "title": "Anak-anak pertama",
+        "body": "Menurut catatan yang disusun, Wang Wang melahirkan anak-anak pertamanya saat berusia sekitar enam bulan, dan semuanya berhasil diadopsi. Tanggal pastinya belum terkonfirmasi."
+      },
+      {
+        "date": "Sekitar pertengahan Juni 2026",
+        "title": "Anak-anak kedua lahir",
+        "body": "Wang Wang melahirkan anak-anak keduanya di dekat sebuah pipa saluran air di pinggir jalan di Desa Pingpu, Kota Jieyang. Anak-anak anjing tersebut berusia sekitar dua minggu saat kejadian pada 28 Juni."
+      },
+      {
+        "date": "28 Juni 2026",
+        "title": "Kejadian",
+        "body": "Menurut catatan yang disusun dan foto-foto yang tersisa, anak-anak anjing dibunuh dan sang induk mengalami luka parah, termasuk luka bakar, dalam rentang waktu yang cukup lama sebelum meninggal di lokasi kejadian."
+      },
+      {
+        "date": "Sekitar awal Agustus 2026",
+        "title": "Dokumentasi mulai beredar publik",
+        "body": "Berdasarkan cap waktu berkas yang ditinjau untuk situs ini, foto dan deskripsi rekaman video terkait kasus ini mulai beredar di media sosial Tiongkok, memicu reaksi publik yang luas."
+      },
+      {
+        "date": "Agustus 2026",
+        "title": "Surat permohonan tertulis disusun",
+        "body": "Para pegiat advokasi menyusun bukti foto dan catatan tertulis menjadi sebuah surat permohonan kepada organisasi internasional, menyerukan undang-undang nasional anti-kekejaman terhadap hewan di Tiongkok."
+      },
+      {
+        "date": "Masih berlangsung",
+        "title": "Status hukum dan legislatif",
+        "body": "Hingga tulisan ini dibuat, kami belum menemukan konfirmasi publik atas tindakan penegakan hukum atau respons legislatif apa pun. Entri ini akan diperbarui jika informasi yang terverifikasi tersedia."
+      }
+    ]
+  },
+  "evidence": {
+    "title": "Bukti",
+    "disclaimerHeading": "Tentang halaman ini",
+    "disclaimerBody": "Materi di halaman ini berasal dari foto-foto dan catatan tertulis yang disusun oleh para pegiat advokasi dan dibagikan kepada situs ini. Materi ini belum diverifikasi secara independen oleh lembaga pers atau penegak hukum. Pernyataan tentang apa yang terjadi mencantumkan sumbernya. Pernyataan tentang siapa yang terlibat, jumlah pasti, usia, dan niat mereka diperlakukan sebagai tuduhan yang belum terkonfirmasi, bukan fakta yang telah ditetapkan — dan situs ini tidak mempublikasikan nama, foto, atau detail identitas lain siapa pun yang dituduh terkait kasus ini, yang sebagian besar dilaporkan berusia di bawah umur.",
+    "discrepancyNote": "Catatan: sumber-sumber yang ditinjau untuk situs ini tidak sepakat mengenai jumlah orang yang dilaporkan terlibat — sebagian menyebutkan empat orang, sebagian lain lima. Perbedaan ini belum terselesaikan dan dicatat di sini apa adanya, bukan diputuskan berdasarkan asumsi.",
+    "photoHeading": "Bukti foto",
+    "photoIntro": "Foto-foto kontekstual yang menunjukkan Wang Wang dan anak-anaknya sebelum kejadian ditampilkan di bawah ini tanpa peringatan. Foto-foto yang mendokumentasikan luka yang dialami selama kejadian disembunyikan di balik peringatan konten.",
+    "contextSubheading": "Sebelum kejadian",
+    "contextPhotos": [
+      { "alt": "Wang Wang menyusui anak-anaknya", "caption": "Wang Wang menyusui anak-anak dari kelahiran sebelumnya, difoto sebelum kejadian." },
+      { "alt": "Wang Wang beristirahat di dekat tempat ia berlindung", "caption": "Wang Wang beristirahat di atas kardus di dekat tempat perlindungannya." },
+      { "alt": "Wang Wang bersama anak-anaknya di dekat jalan setapak tepi air", "caption": "Wang Wang bersama anak-anak yang baru lahir di dekat jalan setapak tepi air, dari video yang dilaporkan direkam sebelum kejadian." },
+      { "alt": "Pipa saluran air di pinggir jalan tempat Wang Wang berlindung bersama anak-anaknya", "caption": "Mulut pipa saluran air di pinggir jalan tempat Wang Wang berlindung bersama anak-anaknya." }
+    ],
+    "graphicSubheading": "Dokumentasi luka",
+    "graphicPhotos": [
+      { "alt": "Foto yang mendokumentasikan luka bakar", "caption": "Mendokumentasikan luka bakar parah di bagian kepala dan tubuh bagian atas." },
+      { "alt": "Foto yang mendokumentasikan tubuh yang dipindahkan", "caption": "Mendokumentasikan tubuh yang dipindahkan dengan alat kayu setelah mengalami luka bakar." },
+      { "alt": "Foto yang mendokumentasikan tingkat keparahan luka bakar", "caption": "Mendokumentasikan tingkat keparahan luka bakar. Orang-orang di sekitar terlihat dalam bingkai foto namun tidak dapat diidentifikasi." },
+      { "alt": "Foto yang mendokumentasikan api yang sedang menyala", "caption": "Mendokumentasikan api yang sedang menyala. Sebuah tangan yang memegang benda terlihat namun tidak dapat diidentifikasi." },
+      { "alt": "Foto yang mendokumentasikan api saat aktif menyala", "caption": "Mendokumentasikan api saat sedang aktif menyala." },
+      { "alt": "Foto yang mendokumentasikan api di dekat salah satu anak anjing", "caption": "Mendokumentasikan api di dekat tubuh salah satu anak anjing." }
+    ],
+    "videoHeading": "Bukti video",
+    "videoIntro": "Menurut catatan yang disusun, beberapa rekaman video dari kejadian ini memang ada. Rekaman-rekaman tersebut ditampilkan di bawah ini, masing-masing disembunyikan di balik peringatan konten grafis dan tidak diputar secara otomatis. Deskripsinya mencerminkan apa yang dijelaskan dalam catatan tertulis mengenai isi setiap rekaman; kami sendiri belum memverifikasi secara independen rekaman tersebut di luar apa yang dijelaskan dalam catatan itu.",
+    "videoListNote": "Rekaman diurutkan di sini agar sesuai dengan penomoran dalam surat permohonan tertulis, yang menyebutkan rekaman 1 hingga 8. Kami belum memastikan secara independen bahwa posisi setiap rekaman di bawah ini sesuai dengan bagian narasi tertentu yang dikaitkan surat tersebut dengan nomor itu.",
+    "videos": [
+      { "id": "Video 1", "body": "Dalam surat itu dijelaskan menunjukkan anak-anak anjing dipukuli, dan kemudian sang induk disiram bahan mudah terbakar lalu dibakar." },
+      { "id": "Video 2", "body": "Dijelaskan menunjukkan pukulan lebih lanjut terhadap anak-anak anjing, termasuk di bagian kepala." },
+      { "id": "Video 3", "body": "Dijelaskan menunjukkan reaksi orang-orang yang menyaksikan saat sang induk terbakar." },
+      { "id": "Video 4", "body": "Dijelaskan menunjukkan reaksi orang-orang yang menyaksikan saat sang induk terbakar (lanjutan)." },
+      { "id": "Video 5", "body": "Dijelaskan menunjukkan tubuh sang induk yang diseret dengan kawat setelah mengalami luka bakar." },
+      { "id": "Video 6", "body": "Dijelaskan menunjukkan momen-momen terakhir sang induk, termasuk luka pada mata, sebelum ia meninggal." },
+      { "id": "Video 7", "body": "Dijelaskan menunjukkan salah satu individu yang terus memukuli sang induk saat sekarat." },
+      { "id": "Video 8", "body": "Dijelaskan menunjukkan tubuh sang induk yang masih dipukuli setelah kematiannya." }
+    ],
+    "documentHeading": "Dokumen sumber utama",
+    "documentBody": "Surat permohonan tertulis yang disusun oleh para pegiat advokasi merupakan sumber utama untuk detail naratif di situs ini. Surat ini awalnya ditulis sebagai permohonan kepada organisasi internasional dan memuat catatan kasus dalam sudut pandang orang pertama. Kami menyediakan versinya sebagai referensi; harap perlakukan deskripsi tentang niat dan urutan kejadian di dalamnya sebagai catatan dari para penyusunnya sendiri, bukan sebagai catatan yang telah diverifikasi secara independen.",
+    "documentLink": "Baca surat permohonan",
+    "documentViewerFallback": "Peramban Anda tidak dapat menampilkan PDF yang disematkan.",
+    "documentDownload": "Unduh PDF",
+    "perpetratorNoteHeading": "Catatan tentang pihak yang terlibat",
+    "perpetratorNoteBody": "Materi yang beredar secara publik tentang kasus ini mencakup nama dan foto individu yang diidentifikasi sebagai pelaku, yang sebagian besar dilaporkan berusia di bawah umur. Situs ini secara sengaja tidak menampilkan ulang materi tersebut. Mempublikasikan detail identitas anak di bawah umur yang dituduh melakukan suatu tindak pidana — sebelum proses hukum apa pun selesai — membawa risiko nyata berupa perundungan, salah identifikasi, dan tanggung jawab hukum, serta tidak sejalan dengan tujuan situs ini, yaitu mendokumentasikan fakta dan mendukung perubahan undang-undang."
+  },
+  "petition": {
+    "title": "Petisi",
+    "intro": "Petisi ini mendukung sebuah perubahan kebijakan yang spesifik namun berlaku umum: undang-undang nasional di Tiongkok yang menjadikan kekejaman terhadap hewan sebagai pelanggaran yang dapat dihukum. Petisi ini tidak menyerukan identifikasi, penyebutan nama, atau hukuman terhadap individu tertentu mana pun.",
+    "askHeading": "Apa yang kami minta",
+    "askBody": "Tiongkok saat ini belum memiliki undang-undang nasional yang secara khusus mengkriminalkan kekejaman terhadap hewan. Para pegiat advokasi di balik kasus ini menyerukan kepada para pembuat undang-undang dan organisasi internasional untuk mendukung diberlakukannya undang-undang semacam itu, sehingga kasus-kasus seperti ini ke depannya dapat ditangani melalui kerangka hukum yang jelas, bukan hanya bergantung pada kemarahan publik semata.",
+    "formHeading": "Cantumkan nama Anda",
+    "formName": "Nama lengkap",
+    "formEmail": "Alamat email (opsional)",
+    "formCountry": "Negara",
+    "formComment": "Komentar (opsional)",
+    "formConsent": "Saya mendukung undang-undang perlindungan hewan yang lebih kuat.",
+    "formSubmit": "Tanda tangani petisi",
+    "formSubmitting": "Mengirim…",
+    "successHeading": "Terima kasih telah menandatangani",
+    "successBody": "Tanda tangan Anda telah tercatat. Pertimbangkan untuk membagikan petisi ini agar menjangkau lebih banyak orang.",
+    "errorBody": "Terjadi kesalahan saat mengirimkan tanda tangan Anda. Silakan coba lagi sesaat lagi.",
+    "countLabel": "orang telah menandatangani",
+    "backHome": "Kembali ke beranda",
+    "backHelp": "Lihat cara lain untuk membantu"
+  },
+  "help": {
+    "title": "Cara Membantu",
+    "intro": "Perhatian publik terhadap kasus ini akan paling efektif jika diarahkan pada tindakan yang konkret dan sah secara hukum. Berikut adalah cara membantu yang tidak melibatkan penyebaran ulang rekaman grafis atau menyasar individu tertentu.",
+    "card1Title": "Tanda tangani petisi",
+    "card1Body": "Cantumkan nama Anda dalam seruan untuk undang-undang nasional anti-kekejaman terhadap hewan di Tiongkok.",
+    "card1Cta": "Tanda tangani sekarang",
+    "card2Title": "Bagikan situs ini",
+    "card2Body": "Bagikan situs ini — alih-alih rekaman grafis mentah — agar lebih banyak orang mengetahui fakta dan tuntutan legislatifnya tanpa terpapar trauma yang tidak perlu.",
+    "card2Cta": "Salin tautan",
+    "card2Copied": "Tautan disalin",
+    "card3Title": "Hubungi perwakilan",
+    "card3Body": "Tulis surat kepada pembuat undang-undang, kedutaan besar, atau organisasi kesejahteraan hewan internasional. Anda dapat mengadaptasi surat permohonan yang disusun untuk kasus ini sebagai titik awal.",
+    "card3Cta": "Baca surat permohonan",
+    "card4Title": "Dukung organisasi kesejahteraan hewan terverifikasi",
+    "card4Body": "Pertimbangkan untuk mendukung tempat penampungan dan organisasi kesejahteraan hewan yang mapan dan terpercaya di daerah Anda atau di Tiongkok. Situs ini tidak mendukung organisasi tertentu mana pun; harap lakukan riset Anda sendiri sebelum berdonasi.",
+    "card5Title": "Laporkan konten secara bertanggung jawab",
+    "card5Body": "Jika Anda menemukan rekaman grafis mentah di media sosial, gunakan fitur pelaporan resmi platform tersebut, alih-alih mengunggah ulang atau membagikannya. Penyebaran luas rekaman grafis telah menyebabkan trauma psikologis yang signifikan bagi banyak orang yang menontonnya.",
+    "card6Title": "Jika konten ini memengaruhi Anda",
+    "card6Body": "Banyak orang yang menonton rekaman terkait kasus ini melaporkan mengalami tekanan emosional, bayangan yang terus terngiang, atau kesulitan tidur. Jika Anda mengalami hal serupa, pertimbangkan untuk membatasi paparan lebih lanjut terhadap materi grafis dan berbicara dengan orang yang Anda percaya atau tenaga profesional kesehatan mental."
+  },
+  "contact": {
+    "title": "Kontak",
+    "intro": "Ini adalah proyek advokasi dan dokumentasi independen, bukan organisasi resmi. Detail kontak di bawah ini bersifat sementara — gantilah dengan detail sebenarnya sebelum situs ini dipublikasikan.",
+    "emailLabel": "Email",
+    "emailValue": "contact@justiceforwangwang.org",
+    "socialLabel": "Media sosial",
+    "formHeading": "Kirim pesan",
+    "formName": "Nama",
+    "formEmail": "Alamat email",
+    "formMessage": "Pesan",
+    "formSubmit": "Kirim pesan",
+    "formSubmitting": "Mengirim…",
+    "successHeading": "Pesan terkirim",
+    "successBody": "Terima kasih telah menghubungi kami. Kami akan membalas sesegera mungkin.",
+    "errorBody": "Terjadi kesalahan saat mengirim pesan Anda. Silakan coba lagi sesaat lagi.",
+    "mediaNote": "Jurnalis, peneliti, dan pihak berwenang yang mencari dokumentasi tambahan, berkas asli, atau dukungan verifikasi mohon menyampaikannya dalam pesan Anda."
+  }
+}

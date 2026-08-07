@@ -36,6 +36,14 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local placeholder data store — contains real visitor PII once the site is live;
+# replace with a real database before launch (see src/app/api/petition/route.ts)
+/data/*.json
+
+# raw intake dump (WhatsApp export zip + unprocessed originals) — duplicates
+# what's already curated into public/; not meant for version control
+/source-material/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "siteName": "Justice for Wang Wang",
+    "titleSuffix": "Justice for Wang Wang",
+    "homeDescription": "A documentation and advocacy site about the death of a stray mother dog, Wang Wang, in Jieyang, Guangdong, China on June 28, 2026 — and a campaign for national animal-cruelty legislation."
+  },
+  "nav": {
+    "home": "Home",
+    "story": "Her Story",
+    "timeline": "Timeline",
+    "evidence": "Evidence",
+    "petition": "Petition",
+    "help": "How to Help",
+    "contact": "Contact",
+    "signPetition": "Sign the Petition"
+  },
+  "footer": {
+    "tagline": "Documenting facts. Calling for a law that protects animals like Wang Wang.",
+    "sourceNote": "This site is compiled from publicly circulated documentation and photographs relating to this case. It is an independent advocacy project, not a law-enforcement or journalistic investigation.",
+    "rights": "This campaign is maintained independently in support of animal-protection legislation in China.",
+    "languages": "Language"
+  },
+  "warnings": {
+    "graphicLabel": "Graphic content",
+    "videoLabel": "Graphic content",
+    "graphicShort": "This image documents injuries sustained during the incident described on this page. It may be disturbing.",
+    "reveal": "Click to view",
+    "hide": "Hide image",
+    "viewFull": "View full image",
+    "videoNote": "Video recordings of this incident exist and are preserved as part of the documentation record. Because of their graphic nature, each recording below is hidden behind a warning screen and does not play automatically. Viewer discretion is strongly advised.",
+    "videoWarningBody": "This recording documents part of the incident described on this page in graphic detail. It will not play automatically.",
+    "videoConfirm": "I understand, play video"
+  },
+  "common": {
+    "readMore": "Read more",
+    "learnMore": "Learn more",
+    "backToTop": "Back to top",
+    "factsHeading": "The facts",
+    "allegationHeading": "What remains unconfirmed",
+    "sourceLabel": "Source",
+    "statusUnconfirmed": "Not publicly confirmed at the time of writing"
+  },
+  "home": {
+    "heroKicker": "An animal-cruelty case from Jieyang, Guangdong, China",
+    "heroTitle": "Justice for Wang Wang",
+    "heroSubtitle": "On June 28, 2026, a stray mother dog and her newborn puppies were killed in Pingpu Village, Jieyang City, Guangdong Province. This site documents what is known, and supports the call for a national law against animal cruelty in China.",
+    "ctaStory": "Read Her Story",
+    "ctaPetition": "Sign the Petition",
+    "factDateLabel": "Date",
+    "factDateValue": "June 28, 2026",
+    "factLocationLabel": "Location",
+    "factLocationValue": "Pingpu Village, Xinheng Town, Jiedong District, Jieyang City, Guangdong, China",
+    "factWhoLabel": "Who",
+    "factWhoValue": "A stray mother dog (\"Wang Wang\") and her newborn puppies",
+    "factAskLabel": "The ask",
+    "factAskValue": "A national law in China that makes animal cruelty a punishable offense",
+    "missionHeading": "Why this site exists",
+    "missionBody": "China currently has no national law that specifically criminalizes cruelty to animals. This site was built to document, as accurately as possible, a case that has caused widespread public distress in China since footage of it began circulating online — and to channel that response into support for legislative change, rather than into the identification or harassment of any individual. Because several of the people reported to be involved are minors, this site does not publish names, photographs, or identifying details of anyone accused in connection with this case.",
+    "summaryHeading": "What happened, briefly",
+    "summaryBody": "According to documentation compiled by advocates and reviewed for this site, a stray mother dog living near a roadside drainage pipe with her newborn puppies was killed over a prolonged period on June 28, 2026. Photographic and video evidence, along with a written account submitted as an appeal to international organizations, describe the puppies being killed first, followed by the mother being beaten and set on fire. This summary reflects what the surviving documentation shows; some details of intent and sequence rely on the compiled account rather than independent verification.",
+    "summaryLink": "Read the full story",
+    "warningHeading": "A note on graphic content",
+    "warningBody": "The Evidence page contains photographs and video recordings documenting injuries and the incident. Each is hidden behind a content warning that requires confirmation before anything graphic is shown or played.",
+    "warningLink": "Go to Evidence",
+    "helpHeading": "What you can do",
+    "helpCard1Title": "Sign the petition",
+    "helpCard1Body": "Add your name to the call for a national animal-cruelty law in China.",
+    "helpCard2Title": "Share responsibly",
+    "helpCard2Body": "Share this site to raise awareness — without resharing graphic footage.",
+    "helpCard3Title": "Support the legislative ask",
+    "helpCard3Body": "Contact representatives and organizations that can act on this.",
+    "helpLink": "See all ways to help"
+  },
+  "story": {
+    "title": "Her Story",
+    "intro": "This account is compiled from a written appeal letter drafted by advocates following the case, together with photographs and file metadata reviewed for this site. Passages describing what happened are attributed to that documentation; we have not independently verified every detail.",
+    "section1Heading": "Who Wang Wang was",
+    "section1Body": "Advocates who compiled the case documentation named the mother dog \"Wang Wang.\" She was a small stray, estimated at a little over one year old, living without an owner or fixed home in Pingpu Village, Jieyang City, Guangdong Province. According to the compiled account, she had given birth to an earlier litter at around six months old and found homes for those puppies; by June 2026 she was raising a second litter, born only about two weeks before the incident and not yet old enough to have opened their eyes.",
+    "section2Heading": "Where she lived",
+    "section2Body": "She and her puppies stayed at the entrance of a small roadside drainage pipe — barely large enough for her and the litter — lined with cardboard and scraps she had gathered. The photographs below, taken before the incident, show her resting nearby and nursing her puppies.",
+    "section3Heading": "The morning of June 28, 2026",
+    "section3Body": "According to the compiled account, the puppies were taken from the drainage pipe, drawing the mother away from her shelter. What followed — captured in photographs and, according to the account, in video recordings — was a prolonged incident lasting over an hour, in which the puppies were killed and the mother sustained severe injuries, including burns, before she died at the scene. Because of how graphic these details are, we describe the documented injuries on the Evidence page rather than in full here, behind a content warning.",
+    "section4Heading": "What the documentation shows",
+    "section4Body": "The surviving photographs are consistent with the written account's description of the puppies being killed before the mother, and of the mother sustaining burn injuries before her death. We have not independently verified claims made in the written account about the intent, state of mind, or exact number of people involved — some sources describe four individuals, others five — and this site does not name or picture anyone in connection with the case.",
+    "section5Heading": "Since then",
+    "section5Body": "Photographs and video described in the compiled account began circulating publicly online in early August 2026, prompting widespread public reaction in China. Advocates drafted a written appeal to international organizations calling attention to the case and to the absence of a national anti-animal-cruelty law in China. As of this writing, we have not found public confirmation of any law-enforcement or legislative response; this page will be updated if that changes.",
+    "imageAltNursing": "Wang Wang nursing her puppies",
+    "imageAltResting": "Wang Wang resting near where she sheltered",
+    "imageAltWaterside": "Wang Wang with her puppies near a waterside path",
+    "imageAltShelter": "The roadside drainage pipe where Wang Wang sheltered with her puppies",
+    "evidenceCta": "View the documented evidence"
+  },
+  "timeline": {
+    "title": "Timeline",
+    "intro": "Dates below are drawn from the compiled case documentation and the file metadata of photographs and videos reviewed for this site. Where a date is approximate, it is marked as such. Where a status is not publicly known, that is stated rather than assumed.",
+    "items": [
+      {
+        "date": "Approx. early 2026",
+        "title": "First litter",
+        "body": "According to the compiled account, Wang Wang gave birth to her first litter at around six months old and found homes for those puppies. Exact date not confirmed."
+      },
+      {
+        "date": "Approx. mid-June 2026",
+        "title": "Second litter born",
+        "body": "Wang Wang gives birth to a second litter near a roadside drainage pipe in Pingpu Village, Jieyang City. The puppies are about two weeks old at the time of the incident on June 28."
+      },
+      {
+        "date": "June 28, 2026",
+        "title": "The incident",
+        "body": "According to the compiled account and surviving photographs, the puppies are killed and the mother dog sustains severe injuries, including burns, over a prolonged period before dying at the scene."
+      },
+      {
+        "date": "Approx. early August 2026",
+        "title": "Documentation circulates publicly",
+        "body": "Photographs and descriptions of video recordings related to the case begin circulating on Chinese social media, based on file timestamps reviewed for this site, prompting widespread public reaction."
+      },
+      {
+        "date": "August 2026",
+        "title": "Written appeal drafted",
+        "body": "Advocates compile photographic evidence and a written account into an appeal letter addressed to international organizations, calling for a national law against animal cruelty in China."
+      },
+      {
+        "date": "Ongoing",
+        "title": "Legal and legislative status",
+        "body": "We have not found public confirmation of any law-enforcement action or legislative response as of this writing. This entry will be updated if verified information becomes available."
+      }
+    ]
+  },
+  "evidence": {
+    "title": "Evidence",
+    "disclaimerHeading": "About this page",
+    "disclaimerBody": "The material on this page is drawn from photographs and a written account compiled by advocates and shared with this site. It has not been independently verified by a news organization or law-enforcement body. Statements about what happened are attributed to that documentation. Statements about who was involved, their exact number, ages, and intent are treated as unconfirmed allegations, not established fact — and this site does not publish names, photographs, or other identifying details of anyone accused in connection with this case, most of whom are reported to be minors.",
+    "discrepancyNote": "Note: sources reviewed for this site disagree on the number of individuals reportedly involved — some describe four, others five. This discrepancy is unresolved and noted here rather than resolved by assumption.",
+    "photoHeading": "Photographic evidence",
+    "photoIntro": "Contextual photographs, showing Wang Wang and her puppies before the incident, are shown below without a warning. Photographs documenting injuries sustained during the incident are hidden behind a content warning.",
+    "contextSubheading": "Before the incident",
+    "contextPhotos": [
+      { "alt": "Wang Wang nursing her puppies", "caption": "Wang Wang nursing puppies from an earlier litter, photographed before the incident." },
+      { "alt": "Wang Wang resting near where she sheltered", "caption": "Wang Wang resting on cardboard near her shelter." },
+      { "alt": "Wang Wang with her puppies near a waterside path", "caption": "Wang Wang with newborn puppies near a waterside path, from a video reportedly recorded before the incident." },
+      { "alt": "The roadside drainage pipe where Wang Wang sheltered with her puppies", "caption": "The roadside drainage pipe entrance where Wang Wang sheltered with her puppies." }
+    ],
+    "graphicSubheading": "Documentation of injuries",
+    "graphicPhotos": [
+      { "alt": "Photograph documenting burn injuries", "caption": "Documents severe burn injuries to the head and upper body." },
+      { "alt": "Photograph documenting the body being moved", "caption": "Documents the body being moved with a wooden implement after sustaining burns." },
+      { "alt": "Photograph documenting the extent of burn injuries", "caption": "Documents the extent of burn injuries. Bystanders are visible in the frame but not identifiable." },
+      { "alt": "Photograph documenting a fire in progress", "caption": "Documents a fire in progress. A hand holding an object is visible but not identifiable." },
+      { "alt": "Photograph documenting the fire while active", "caption": "Documents the fire while actively burning." },
+      { "alt": "Photograph documenting the fire near one of the puppies", "caption": "Documents the fire in proximity to the body of one of the puppies." }
+    ],
+    "videoHeading": "Video evidence",
+    "videoIntro": "According to the compiled account, several video recordings of the incident exist. They are presented below, each hidden behind a graphic-content warning and set not to play automatically. The descriptions reflect what the written account says each recording documents; we have not independently verified the recordings ourselves beyond what is described in that account.",
+    "videoListNote": "Recordings are ordered here to match the numbering used in the written appeal letter, which references recordings 1 through 8. We have not independently confirmed that each recording's position below matches the specific narrative point the letter attributes to that number.",
+    "videos": [
+      { "id": "Video 1", "body": "Described in the letter as showing the puppies being struck, and later the mother dog being doused with an accelerant and set alight." },
+      { "id": "Video 2", "body": "Described as showing further blows inflicted on the puppies, including to the head." },
+      { "id": "Video 3", "body": "Described as showing onlookers' reactions while the mother dog was burning." },
+      { "id": "Video 4", "body": "Described as showing onlookers' reactions while the mother dog was burning (continued)." },
+      { "id": "Video 5", "body": "Described as showing the mother dog's body being dragged with wire after she had sustained burns." },
+      { "id": "Video 6", "body": "Described as showing the mother dog's final moments, including an eye injury, before she died." },
+      { "id": "Video 7", "body": "Described as showing one individual continuing to strike the mother dog as she was dying." },
+      { "id": "Video 8", "body": "Described as showing the mother dog's body being struck after death." }
+    ],
+    "documentHeading": "Primary source document",
+    "documentBody": "The written appeal letter compiled by advocates is the primary source for the narrative details on this site. It was drafted as a letter to international organizations and includes a first-person account of the case. We are making a version of it available for reference; treat its descriptions of intent and sequence as the advocates' own account rather than an independently verified record.",
+    "documentLink": "Read the appeal letter",
+    "documentViewerFallback": "Your browser can't display the embedded PDF.",
+    "documentDownload": "Download PDF",
+    "perpetratorNoteHeading": "A note on the individuals involved",
+    "perpetratorNoteBody": "Material circulating publicly about this case includes names and photographs of individuals identified as responsible, most of whom are reported to be minors. This site deliberately does not reproduce that material. Publishing identifying details of minors accused of a crime — before any legal process has run its course — carries real risks of harassment, misidentification, and legal liability, and does not serve this site's purpose of documenting facts and supporting legislative change."
+  },
+  "petition": {
+    "title": "Petition",
+    "intro": "This petition supports a specific, general policy change: a national law in China that makes cruelty to animals a punishable offense. It does not call for the identification, naming, or punishment of any specific individual.",
+    "askHeading": "What we're asking for",
+    "askBody": "China does not currently have a national law specifically criminalizing animal cruelty. Advocates behind this case are calling on lawmakers and international organizations to support the introduction of such a law, so that cases like this one can be addressed through a clear legal framework rather than relying on public outcry alone.",
+    "formHeading": "Add your name",
+    "formName": "Full name",
+    "formEmail": "Email address (optional)",
+    "formCountry": "Country",
+    "formComment": "Comment (optional)",
+    "formConsent": "I support stronger animal protection laws.",
+    "formSubmit": "Sign the petition",
+    "formSubmitting": "Submitting…",
+    "successHeading": "Thank you for signing",
+    "successBody": "Your signature has been recorded. Consider sharing this petition to reach more people.",
+    "errorBody": "Something went wrong submitting your signature. Please try again in a moment.",
+    "countLabel": "signatures so far",
+    "backHome": "Back to home",
+    "backHelp": "See other ways to help"
+  },
+  "help": {
+    "title": "How to Help",
+    "intro": "Public attention to this case is strongest when it's channeled toward concrete, lawful action. Here are ways to help that don't involve resharing graphic footage or targeting individuals.",
+    "card1Title": "Sign the petition",
+    "card1Body": "Add your name to the call for a national animal-cruelty law in China.",
+    "card1Cta": "Sign now",
+    "card2Title": "Share this site",
+    "card2Body": "Share this site — rather than raw graphic footage — so more people learn about the facts and the legislative ask without being exposed to unnecessary trauma.",
+    "card2Cta": "Copy link",
+    "card2Copied": "Link copied",
+    "card3Title": "Contact representatives",
+    "card3Body": "Write to lawmakers, embassies, or international animal-welfare organizations. You can adapt the written appeal letter compiled for this case as a starting point.",
+    "card3Cta": "Read the appeal letter",
+    "card4Title": "Support verified animal-welfare organizations",
+    "card4Body": "Consider supporting established, reputable animal shelters and welfare organizations in your area or in China. This site does not endorse a specific organization; please do your own research before donating.",
+    "card5Title": "Report content responsibly",
+    "card5Body": "If you encounter the raw graphic footage on social media, use each platform's official reporting tools rather than re-uploading or resharing it. Widespread resharing of graphic footage has already caused significant psychological distress to many viewers.",
+    "card6Title": "If this content has affected you",
+    "card6Body": "Many people who viewed footage related to this case have reported distress, intrusive thoughts, or difficulty sleeping. If that's true for you, consider limiting further exposure to graphic material and speaking with someone you trust or a mental-health professional."
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "This is an independent advocacy and documentation project, not an official organization. Contact details below are placeholders — replace them with real details before publishing.",
+    "emailLabel": "Email",
+    "emailValue": "contact@justiceforwangwang.org",
+    "socialLabel": "Social",
+    "formHeading": "Send a message",
+    "formName": "Name",
+    "formEmail": "Email address",
+    "formMessage": "Message",
+    "formSubmit": "Send message",
+    "formSubmitting": "Sending…",
+    "successHeading": "Message sent",
+    "successBody": "Thank you for reaching out. We'll get back to you when we can.",
+    "errorBody": "Something went wrong sending your message. Please try again in a moment.",
+    "mediaNote": "Journalists, researchers, and authorities seeking additional documentation, original files, or verification support should say so in their message."
+  }
+}
